@@ -99,7 +99,8 @@ Nox-Brightness-Control/
 ├── main.py
 ├── requirements.txt
 ├── README.md
-└── screenshots/
+└── License
+
 ```
 
 ## Future Improvements
@@ -145,7 +146,9 @@ Connect With Me
 If you like this project or want to discuss improvements, feel free to connect with me:
 
 GitHub: https://github.com/Saidamin45
+
 LinkedIn:https://www.linkedin.com/in/said-amin-349b7a284/
+
 Repository: https://github.com/Saidamin45/Nox-Brightness-Control
 
 If you find Nox Brightness Control useful, consider giving the repository a ⭐ on GitHub.
